@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Del Nero 375 | Restaurante & Gastronomía - Cusco</title>
+    <link rel="stylesheet" href="estilosDAS.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra Lateral de Navegación -->
+    <aside class="sidebar" id="sidebar">
+        <div class="logo">
+            <h2>Del Nero 375</h2>
+            <p class="ciudad">Cusco - Perú</p>
+            <p class="web">nerodela375.com</p>
+        </div>
+        <ul class="menu">
+            <li><a href="#dashboard" class="menu-item active"><i class="fas fa-chart-pie"></i> Panel Principal</a></li>
+            <li><a href="#pedidos" class="menu-item"><i class="fas fa-concierge-bell"></i> Gestión de Pedidos</a></li>
+            <li><a href="#ventas" class="menu-item"><i class="fas fa-cash-register"></i> Ventas y Facturación</a></li>
+            <li><a href="#inventario" class="menu-item"><i class="fas fa-boxes-stacked"></i> Control de Inventario</a></li>
+            <li><a href="#reservas" class="menu-item"><i class="fas fa-calendar-check"></i> Reservas</a></li>
+            <li><a href="#entregas" class="menu-item"><i class="fas fa-motorcycle"></i> Entregas a Domicilio</a></li>
+            <li><a href="#caja" class="menu-item"><i class="fas fa-wallet"></i> Control de Caja</a></li>
+            <li><a href="#configuracion" class="menu-item"><i class="fas fa-gear"></i> Configuración</a></li>
+        </ul>
+        <div class="footer-sidebar">
+            <p>© 2026 Del Nero 375</p>
+        </div>
+    </aside>
+
+    <!-- Botón para abrir/cerrar menú en celulares -->
+    <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+
+    <!-- Contenido Principal -->
+    <main class="contenido">
+
+        <!-- Panel Principal -->
+        <section id="dashboard" class="seccion activa">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Panel de Control</h1>
+                    <p class="subtitulo">Bienvenido de nuevo, aquí está el resumen de tu día</p>
+                </div>
+                <div class="fecha-actual">
+                    <i class="fas fa-calendar-day"></i>
+                    <span>24 de Mayo de 2026</span>
+                </div>
+            </div>
+
+            <!-- Tarjetas de Resumen -->
+            <div class="tarjetas-resumen">
+
+    <div class="tarjeta">
+        <h3>Pedidos Totales</h3>
+        <p id="dashPedidos">0</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Pedidos Activos</h3>
+        <p id="dashActivos">0</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Reservas</h3>
+        <p id="dashReservas">0</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Stock Bajo</h3>
+        <p id="dashStock">0</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Ingresos</h3>
+        <p id="dashIngresos">S/ 0.00</p>
+    </div>
+
+</div>
+
+            <!-- Gráficos y Listas -->
+            <div class="contenedor-doble">
+                <div class="columna-grande">
+                    <div class="tarjeta-contenido">
+                        <h2><i class="fas fa-utensils"></i> Últimos Pedidos Recientes</h2>
+                        <ul class="lista-datos">
+                            <li>
+                                <div class="info-pedido">
+                                    <span class="codigo">#8852</span>
+                                    <span>Mesa 4 - Lomo Saltado, Ceviche</span>
+                                </div>
+                                <span class="estado pendiente">Pendiente</span>
+                            </li>
+                            <li>
+                                <div class="info-pedido">
+                                    <span class="codigo">#8851</span>
+                                    <span>Domicilio - Av. El Sol 456</span>
+                                </div>
+                                <span class="estado listo">En Camino</span>
+                            </li>
+                            <li>
+                                <div class="info-pedido">
+                                    <span class="codigo">#8850</span>
+                                    <span>Mesa 2 - Arroz con Pollo</span>
+                                </div>
+                                <span class="estado entregado">Entregado</span>
+                            </li>
+                            <li>
+                                <div class="info-pedido">
+                                    <span class="codigo">#8849</span>
+                                    <span>Para Llevar - Sr. Carlos</span>
+                                </div>
+                                <span class="estado entregado">Entregado</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="columna-chica">
+                    <div class="tarjeta-contenido">
+                        <h2><i class="fas fa-boxes"></i> Alertas de Stock</h2>
+                        <ul class="lista-datos">
+                            <li>
+                                <span>Arroz Blanco</span>
+                                <div class="barra-nivel"><div class="nivel bajo"></div></div>
+                                <span class="texto-alerta">5 kg restantes</span>
+                            </li>
+                            <li>
+                                <span>Limón</span>
+                                <div class="barra-nivel"><div class="nivel critico"></div></div>
+                                <span class="texto-alerta">2 kg restantes</span>
+                            </li>
+                            <li>
+                                <span>Pollo</span>
+                                <div class="barra-nivel"><div class="nivel medio"></div></div>
+                                <span class="texto-alerta">12 kg restantes</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gestión de Pedidos -->
+        <section id="pedidos" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Gestión de Pedidos</h1>
+                    <p class="subtitulo">Registro y seguimiento de todos los pedidos del restaurante</p>
+                </div>
+                <button class="btn-principal" onclick="agregarPedido()"><i class="fas fa-plus"></i> Nuevo Pedido</button>
+            </div>
+
+            <div class="tarjeta-formulario">
+                <h3>Datos del Nuevo Pedido</h3>
+                <div class="formulario-grid">
+                    <div>
+                        <label>Tipo de Atención</label>
+                        <select id="tipoPedido" class="input-estilizado">
+                            <option value="mesa">🍽️ Para Mesa</option>
+                            <option value="llevar">🥡 Para Llevar</option>
+                            <option value="domicilio">🚚 Entrega a Domicilio</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label>N° Mesa / Dirección</label>
+                        <input type="text" class="input-estilizado" placeholder="Ej: Mesa 5 o Av. Las Rosas" id="datoPedido">
+                    </div>
+                    <div>
+                        <label>Producto / Plato</label>
+                        <input type="text" class="input-estilizado" placeholder="Ej: Lomo Saltado" id="productoPedido">
+                    </div>
+                    <div>
+                        <label>Cantidad</label>
+                        <input type="number" class="input-estilizado" placeholder="1" id="cantidadPedido" min="1">
+                    </div>
+                </div>
+            </div>
+
+            <div class="tarjeta-tabla">
+                <h3>Lista de Pedidos Activos</h3>
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th>ID Pedido</th>
+                            <th>Tipo</th>
+                            <th>Detalle</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaPedidos">
+                        <tr class="vacio">
+                            <td colspan="5" class="texto-vacio">Aún no hay pedidos registrados. ¡Agrega uno nuevo!</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Ventas y Facturación -->
+        <section id="ventas" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Ventas y Facturación</h1>
+                    <p class="subtitulo">Control de ingresos, boletas y facturas emitidas</p>
+                </div>
+            </div>
+
+            <div class="tarjetas-resumen">
+                <div class="tarjeta resumen-venta">
+                    <div class="icono-grande"><i class="fas fa-sack-dollar"></i></div>
+                    <h3>Total Ventas</h3>
+                    <p class="numero-grande">S/ 4,580.00</p>
+                    <p class="texto-secundario">Acumulado del mes</p>
+                </div>
+                <div class="tarjeta resumen-venta">
+                    <div class="icono-grande efectivo"><i class="fas fa-money-bill-wave"></i></div>
+                    <h3>Pago en Efectivo</h3>
+                    <p class="numero-grande">S/ 2,100.00</p>
+                    <p class="texto-secundario">45.8% del total</p>
+                </div>
+                <div class="tarjeta resumen-venta">
+                    <div class="icono-grande tarjeta"><i class="fas fa-credit-card"></i></div>
+                    <h3>Tarjeta / Yape</h3>
+                    <p class="numero-grande">S/ 2,480.00</p>
+                    <p class="texto-secundario">54.2% del total</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-tabla">
+                <h3>Historial de Transacciones Recientes</h3>
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th>Fecha y Hora</th>
+                            <th>Cliente</th>
+                            <th>Total</th>
+                            <th>Comprobante</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>24/05/2026 - 10:45</td>
+                            <td>Cliente General</td>
+                            <td>S/ 45.00</td>
+                            <td><span class="etiqueta">Boleta B001</span></td>
+                            <td><span class="estado entregado">Emitido</span></td>
+                        </tr>
+                        <tr>
+                            <td>24/05/2026 - 10:30</td>
+                            <td>Juan Pérez Quispe</td>
+                            <td>S/ 89.00</td>
+                            <td><span class="etiqueta factura">Factura F001</span></td>
+                            <td><span class="estado entregado">Emitido</span></td>
+                        </tr>
+                        <tr>
+                            <td>24/05/2026 - 09:15</td>
+                            <td>María Lopez</td>
+                            <td>S/ 32.50</td>
+                            <td><span class="etiqueta">Boleta B002</span></td>
+                            <td><span class="estado entregado">Emitido</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Inventario -->
+        <section id="inventario" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Control de Inventario</h1>
+                    <p class="subtitulo">Entradas, salidas y monitoreo de stock de insumos</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-formulario">
+                <h3>Registrar Movimiento de Almacén</h3>
+                <div class="formulario-grid">
+                    <div>
+                        <label>Nombre del Insumo / Producto</label>
+                        <input type="text" class="input-estilizado" placeholder="Ej: Aceite, Arroz, Pollo" id="nombreProd">
+                    </div>
+                    <div>
+                        <label>Cantidad</label>
+                        <input type="number" class="input-estilizado" placeholder="0.00" id="cantProd" min="1">
+                    </div>
+                    <div>
+                        <label>Tipo de Movimiento</label>
+                        <select id="tipoMov" class="input-estilizado">
+                            <option value="entrada">📥 Entrada / Compra</option>
+                            <option value="salida">📤 Salida / Consumo</option>
+                        </select>
+                    </div>
+                    <div class="boton-columna">
+                        <button class="btn-principal btn-full" onclick="registrarMovimiento()">Guardar Registro</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tarjeta-tabla">
+                <h3>Estado Actual de Stock</h3>
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Stock Actual</th>
+                            <th>Unidad</th>
+                            <th>Stock Mínimo</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stockActual">
+                        <tr>
+                            <td>Arroz Blanco Superior</td>
+                            <td>25.00</td>
+                            <td>kg</td>
+                            <td>10.00</td>
+                            <td><span class="estado ok">✅ Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>Limón de Mesa</td>
+                            <td>2.00</td>
+                            <td>kg</td>
+                            <td>5.00</td>
+                            <td><span class="estado bajo">⚠️ Stock Bajo</span></td>
+                        </tr>
+                        <tr>
+                            <td>Filete de Pescado</td>
+                            <td>8.50</td>
+                            <td>kg</td>
+                            <td>5.00</td>
+                            <td><span class="estado ok">✅ Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>Sal Fina</td>
+                            <td>0.50</td>
+                            <td>kg</td>
+                            <td>2.00</td>
+                            <td><span class="estado critico">❌ Agotándose</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Reservas -->
+        <section id="reservas" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Gestión de Reservas</h1>
+                    <p class="subtitulo">Administra las mesas y reservas de tus clientes</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-formulario">
+                <h3>Nueva Reserva de Mesa</h3>
+                <div class="formulario-grid">
+                    <div>
+                        <label>Nombre Completo</label>
+                        <input type="text" class="input-estilizado" placeholder="Nombre del cliente" id="nombreRes">
+                    </div>
+                    <div>
+                        <label>Teléfono / Celular</label>
+                        <input type="tel" class="input-estilizado" placeholder="999 888 777" id="telRes">
+                    </div>
+                    <div>
+                        <label>Fecha</label>
+                        <input type="date" class="input-estilizado" id="fechaRes">
+                    </div>
+                    <div>
+                        <label>Hora</label>
+                        <input type="time" class="input-estilizado" id="horaRes">
+                    </div>
+                    <div>
+                        <label>N° de Personas</label>
+                        <input type="number" class="input-estilizado" placeholder="2" id="persRes" min="1">
+                    </div>
+                    <div class="boton-columna">
+                        <button class="btn-principal btn-full" onclick="agregarReserva()">Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tarjeta-tabla">
+                <h3>Calendario de Reservas</h3>
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Cliente</th>
+                            <th>Personas</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaReservas">
+                        <tr>
+                            <td>24/05/2026</td>
+                            <td>13:00</td>
+                            <td>Roberto Carlos</td>
+                            <td>4 Personas</td>
+                            <td><span class="estado listo">Confirmada</span></td>
+                            <td><button class="btn-accion verde">✓</button></td>
+                        </tr>
+                        <tr>
+                            <td>24/05/2026</td>
+                            <td>14:30</td>
+                            <td>María Ángeles</td>
+                            <td>2 Personas</td>
+                            <td><span class="estado pendiente">Pendiente</span></td>
+                            <td><button class="btn-accion verde">✓</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Entregas, Caja y Configuración se mantienen con el mismo diseño estilizado -->
+        <!-- ... (El resto de secciones mantienen la estructura visual mejorada) ... -->
+
+        <!-- Entregas -->
+        <section id="entregas" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Entregas a Domicilio</h1>
+                    <p class="subtitulo">Seguimiento y asignación de pedidos fuera del local</p>
+                </div>
+            </div>
+            <div class="tarjeta-formulario">
+                <h3>Asignar Nueva Entrega</h3>
+                <div class="formulario-grid">
+                    <div><label>Dirección Completa</label><input type="text" class="input-estilizado" id="dirEntrega"></div>
+                    <div><label>Teléfono Cliente</label><input type="tel" class="input-estilizado" id="telEntrega"></div>
+                    <div><label>Referencia</label><input type="text" class="input-estilizado" id="refEntrega"></div>
+                    <div><label>Repartidor</label>
+                        <select id="repartidor" class="input-estilizado">
+                            <option value="1">Carlos - Repartidor 1</option>
+                            <option value="2">Luis - Repartidor 2</option>
+                        </select>
+                    </div>
+                    <div class="boton-columna"><button class="btn-principal btn-full">Asignar</button></div>
+                </div>
+            </div>
+            <div class="tarjetas-resumen">
+                <div class="tarjeta resumen-venta"><h3>Pendientes</h3><p class="numero-grande">4</p></div>
+                <div class="tarjeta resumen-venta"><h3>En Camino</h3><p class="numero-grande">2</p></div>
+                <div class="tarjeta resumen-venta"><h3>Entregados</h3><p class="numero-grande">12</p></div>
+            </div>
+        </section>
+
+        <!-- Control de Caja -->
+        <section id="caja" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Control de Caja</h1>
+                    <p class="subtitulo">Movimientos de dinero, apertura y cierre de turno</p>
+                </div>
+            </div>
+            <div class="contenedor-doble">
+                <div class="columna-grande">
+                    <div class="tarjeta-contenido">
+                        <h2>Resumen del Día</h2>
+                        <div class="resumen-caja">
+                            <p>Saldo Inicial: <strong>S/ 200.00</strong></p>
+                            <p>Total Ingresos: <strong id="ingresosDia">S/ 1,850.00</strong></p>
+                            <p>Total Egresos: <strong id="egresosDia">S/ 150.00</strong></p>
+                            <p class="total-grande">Saldo Final: S/ 1900.00</p>
+                            <button class="btn-principal rojo">Cerrar Caja del Día</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="columna-chica">
+                    <div class="tarjeta-contenido">
+                        <h2>Registrar Movimiento</h2>
+                        <div class="formulario-simple">
+                            <select id="tipoMovCaja" class="input-estilizado"><option value="ingreso">Ingreso</option><option value="egreso">Egreso</option></select>
+                            <input type="text" class="input-estilizado" placeholder="Concepto" id="conceptoCaja">
+                            <input type="number" class="input-estilizado" placeholder="Monto S/" id="montoCaja" step="0.10">
+                            <button class="btn-principal btn-full" onclick="registrarCaja()">Guardar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Configuración -->
+        <section id="configuracion" class="seccion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h1>Configuración del Sistema</h1>
+                    <p class="subtitulo">Datos generales y ajustes del sistema</p>
+                </div>
+            </div>
+            <div class="tarjeta-contenido">
+                <h2>Datos de la Empresa</h2>
+                <p><strong>Nombre Comercial:</strong> Restaurante Del Nero 375</p>
+                <p><strong>Ubicación:</strong> Cusco, Perú</p>
+                <p><strong>Dirección Web:</strong> https://www.nerodela375.com</p>
+                <p><strong>Representante Legal:</strong> Administrador</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
